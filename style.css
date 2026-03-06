@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 900px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.hero{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+.hero .text{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.hero .image{
+    width: 500px;
+    height: 300px;
+    background-color: lightgray;
+}
+
+.hero button{
+    width: 100px;
+}
+
+.courses{
+    margin: 20px 0;
+}
+
+.courses-header{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.courses-list{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.course{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.course .image{
+    height: 160px;
+    background-color: lightgray;
+    border-radius: 4px;
+}
